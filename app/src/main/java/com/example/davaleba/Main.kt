@@ -24,13 +24,6 @@ fun main() {
     println("\n" + "=".repeat(30) + "\n")
 
 
-    println("--- Demonstrating Polymorphism (Bonus) ---")
-    val accounts: List<Account> = listOf(acc1, acc2)
 
-    for (account in accounts) {
-        println("Depositing 50.0 to account: ${account.accountNumber}")
-        account.deposit(50.0) //
-        account.printInfo()
-        println()
-    }
+
 }
